@@ -11,7 +11,9 @@
     "build:vite": "vite build",
     "preview:vite": "vite preview",
     "dev:rollup": "rollup -c rollup.config.mjs -w",
-    "build:rollup": "cross-env NODE_ENV=production rollup -c rollup.config.mjs"
+    "build:rollup": "cross-env NODE_ENV=production rollup -c rollup.config.mjs",
+    "build:rolldown": "cross-env NODE_ENV=production rolldown -c rolldown.config.mjs",
+    "dev:rolldown": "rolldown -c rolldown.config.mjs -w"
   },
   "keywords": [],
   "author": "",
@@ -34,7 +36,9 @@
     "css-loader": "^7.1.2",
     "html-webpack-plugin": "^5.6.5",
     "mini-css-extract-plugin": "^2.9.4",
+    "rolldown": "1.0.0-beta.53",
     "rollup": "^4.53.3",
+    "rollup-plugin-delete": "^3.0.1",
     "rollup-plugin-livereload": "^2.0.5",
     "rollup-plugin-postcss": "^4.0.2",
     "rollup-plugin-serve": "^3.0.0",
